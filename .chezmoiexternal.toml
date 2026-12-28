@@ -1,0 +1,13 @@
+# Third-party repositories that the dotfiles need.
+# chezmoi clones a repository when its directory is missing. chezmoi does not update the clones.
+# To update all of them, run: chezmoi apply --refresh-externals
+
+# .zshrc loads oh-my-zsh.
+[".oh-my-zsh"]
+    type = "git-repo"
+    url = "https://github.com/ohmyzsh/ohmyzsh.git"
+
+# .tmux.conf loads TPM. To install the tmux plugins, press prefix + I in tmux.
+[".tmux/plugins/tpm"]
+    type = "git-repo"
+    url = "https://github.com/tmux-plugins/tpm.git"

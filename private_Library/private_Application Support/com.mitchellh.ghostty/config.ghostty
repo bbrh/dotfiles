@@ -1,0 +1,5 @@
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 12
+macos-option-as-alt = true
+keybind = alt+backspace=text:\x17
+theme = light:Github Dark Dimmed,dark:Gruvbox Material Dark

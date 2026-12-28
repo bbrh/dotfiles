@@ -1,0 +1,14 @@
+# Targets that chezmoi must not create on a specific operating system.
+
+{{ if ne .chezmoi.os "darwin" }}
+# Only for macOS
+Library
+.local/bin/codex
+.chezmoiscripts/install-packages-macos.sh
+{{ end }}
+
+{{ if ne .chezmoi.os "linux" }}
+# Only for Debian
+.config/git
+.chezmoiscripts/install-packages-debian.sh
+{{ end }}

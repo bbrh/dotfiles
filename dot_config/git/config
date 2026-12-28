@@ -1,0 +1,4 @@
+# Only for Debian: git gets the GitHub credentials from the gh command.
+# On macOS, git uses the keychain.
+[credential "https://github.com"]
+	helper = !gh auth git-credential

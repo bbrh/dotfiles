@@ -1,0 +1,22 @@
+[core]
+	editor = nvim
+	excludesfile = ~/.gitignore_global
+[user]
+	email = 875739+bbrh@users.noreply.github.com
+	name = Alex Polovian
+[push]
+	default = simple
+	autoSetupRemote = true
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+[pull]
+	rebase = true
+[init]
+	defaultBranch = main
+[fetch]
+	prune = true
+[alias]
+	sp = status --porcelain=v1
